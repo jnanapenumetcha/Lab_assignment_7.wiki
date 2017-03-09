@@ -13,17 +13,17 @@ Initially application is provided with a login page which has options for "Login
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Login.jpeg)
 
-https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web2.PNG
+![]https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web2.PNG
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Logged.jpeg)
 
 On Clicking Register, the registration page is displayed and allows the user to register with a username.
 
-https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web3.PNG
+![]https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web3.PNG
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Regsiter.jpeg)
 
-https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web4.PNG
+![]https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web4.PNG
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Registered.jpeg)
 
