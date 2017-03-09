@@ -68,7 +68,7 @@ MOBILE
 
 BROWSER
 
-![]https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web7.PNG
+![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web7.PNG)
 
 Classification of Text: FootBall is given below
 
