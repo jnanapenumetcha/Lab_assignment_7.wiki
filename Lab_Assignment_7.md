@@ -1,21 +1,26 @@
-SUBJECT : ADVANCE SOFTWARE ENGINEERING
+**SUBJECT : ADVANCE SOFTWARE ENGINEERING**
 
-NAME : JNANA GAYATHRI PENUMETCHA
+**NAME : JNANA GAYATHRI PENUMETCHA**
 
-CLASS ID : 70
+**CLASS ID : 70**
 
 Enclosing the screenshots of both and mobile execution.
 
 Created an Ionic Application related to our project "Smart Eating - Food Guide".
 Initially application is provided with a login page which has options for "Login and Register".
 
-WEB BROSWER 
+In this assignment, I have used
+
+API used for classification: https://www.uclassify.com/ (A knowledge service API)
+API used for Visualization: https://developers.google.com/chart/
+
+**WEB BROSWER **
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web1.PNG)
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web2.PNG)
 
-Mobile 
+**Mobile **
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Login.jpeg)
 
@@ -23,13 +28,13 @@ Mobile
 
 On Clicking Register, the registration page is displayed and allows the user to register with a username.
 
-WEB BROWSER
+**WEB BROWSER**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web3.PNG)
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web4.PNG)
 
-MOBILE
+**MOBILE**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Regsiter.jpeg)
 
@@ -37,11 +42,11 @@ MOBILE
 
 On clicking Login, the application redirects to home page where he can search for restaurants and classify the data.
 
-MOBILE
+**MOBILE**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Image.jpeg)
 
-WEB
+**WEB**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web5.PNG)
 
@@ -50,45 +55,45 @@ API used for classification: https://www.uclassify.com/ (A knowledge service API
 API used for Visualization: https://developers.google.com/chart/
 Classification of Text: Banana is given below
 
-MOBILE
+**MOBILE**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Image1.jpeg)
 
-BROWSER
+**BROWSER**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web6.PNG)
 
 Visualization of Text: Banana which is classified above is appeared as:
 
 
-MOBILE
+**MOBILE**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Image2.jpeg)
 
 
-BROWSER
+**BROWSER**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web7.PNG)
 
 Classification of Text: FootBall is given below
 
 
-MOBILE
+**MOBILE**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Image3.jpeg)
 
 
-BROWSER
+**BROWSER**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web8.PNG)
 
 As FootBall is a sport, we can see that value 1 is given for category sport and remaining values are negligible. and visualization is given below.
 
-MOBILE
+**MOBILE**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Image4.jpeg)
 
-BROWSER
+**BROWSER**
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web9.PNG)
 
@@ -96,7 +101,15 @@ I have used karma with jasmine to test my application. I have tried writing smal
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Karma.PNG)
 
-Wireframes 
+**Wireframes **
+
+![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/login(1).png)
+
+![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Register(1).png)
+
+![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Home(1).png)
+
+![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Classification.png)
 
 
-
+Thank you !
