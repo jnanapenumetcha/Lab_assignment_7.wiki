@@ -92,6 +92,7 @@ BROWSER
 
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/web9.PNG)
 
+I have used karma with jasmine to test my application. I have tried writing small test cases for the same.
 
 
 
