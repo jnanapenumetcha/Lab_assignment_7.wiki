@@ -94,5 +94,9 @@ BROWSER
 
 I have used karma with jasmine to test my application. I have tried writing small test cases for the same.
 
+![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Karma.PNG)
+
+Wireframes 
+
 
 
