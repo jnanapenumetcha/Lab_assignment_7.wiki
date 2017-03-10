@@ -139,6 +139,10 @@ I have used karma with jasmine to test my application. I have tried writing smal
 ![](https://github.com/jnanapenumetcha/Lab_assignment_7/blob/master/Documentation/Karma.PNG)
 
 
+You may verify through
+
+https://github.com/jnanapenumetcha/Lab_assignment_7/tree/master/Source/IonicApplication/tests
+
 
 **Wireframes **
 
